@@ -1,1 +1,1 @@
-Welcome to the notes wiki!
+安全知识学习
